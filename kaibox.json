@@ -1,0 +1,842 @@
+{
+  "1": {
+    "index": "001",
+    "title": "Row Row Row Your Boat",
+    "artist": "Nursery Rhymes 123",
+    "cover": "001.png",
+    "tags": ["nursery-rhyme","children","traditional","folk","sing-along","round","english"]
+  },
+  "2": {
+    "index": "002",
+    "title": "Boom Boom Boom",
+    "artist": "The Outhere Brothers",
+    "cover": "002.png",
+    "tags": ["eurodance","dance","90s","club","party","electronic","hip-hop"]
+  },
+  "3": {
+    "index": "003",
+    "title": "Capricho Arabe",
+    "artist": "Francisco Tárrega Ana Vidović",
+    "cover": "003.png",
+    "tags": ["classical","romantic","guitar","solo","instrumental","spanish","virtuoso"]
+  },
+  "4": {
+    "index": "004",
+    "title": "Agamemnon",
+    "artist": "The Teacups",
+    "cover": "004.png",
+    "tags": ["folk","traditional","british-folk","vocal-harmony","acoustic"]
+  },
+  "5": {
+    "index": "005",
+    "title": "Puttin' On The Ritz",
+    "artist": "Irving Berlin 10forBrass",
+    "cover": "005.png",
+    "tags": ["jazz","swing","brass","big-band","american-songbook","instrumental"]
+  },
+  "6": {
+    "index": "006",
+    "title": "Paint It Black",
+    "artist": "The Rolling Stones",
+    "cover": "006.png",
+    "tags": ["rock","classic-rock","60s","psychedelic-rock","british","guitar"]
+  },
+  "7": {
+    "index": "007",
+    "title": "Kiss Of Fire",
+    "artist": "Louis Armstrong",
+    "cover": "007.png",
+    "tags": ["jazz","traditional-pop","vocal","trumpet","classic","american"]
+  },
+  "8": {
+    "index": "008",
+    "title": "Toccata",
+    "artist": "Luca Sestak",
+    "cover": "008.png",
+    "tags": ["jazz","piano","boogie-woogie","classical-crossover","virtuoso","instrumental"]
+  },
+  "9": {
+    "index": "009",
+    "title": "Violet",
+    "artist": "Connor Price Killa",
+    "cover": "009.png",
+    "tags": ["hip-hop","rap","modern","canadian","energetic"]
+  },
+  "10": {
+    "index": "010",
+    "title": "Clint Eastwood",
+    "artist": "Gorillaz Del The Funky Homosapien",
+    "cover": "010.png",
+    "tags": ["alternative","trip-hop","hip-hop","electronic","british","rap"]
+  },
+  "11": {
+    "index": "011",
+    "title": "Le Nozze Di Figaro K 492 Act II Scene 2 Voi Che Sapete Che Cosa è Amor",
+    "artist": "Wolfgang Amadeus Mozart Juliette M",
+    "cover": "011.png",
+    "tags": ["classical","opera","mozart","classical-period","mezzo-soprano","aria","orchestral"]
+  },
+  "12": {
+    "index": "012",
+    "title": "Minor Swing",
+    "artist": "Django Reinhardt Stéphane Grappelli Quintette du Hot Club de France",
+    "cover": "012.png",
+    "tags": ["gypsy-jazz","jazz","swing","guitar","violin","instrumental","french"]
+  },
+  "13": {
+    "index": "013",
+    "title": "Ça M'énerve",
+    "artist": "Helmut Fritz",
+    "cover": "013.png",
+    "tags": ["electropop","dance","comedy","french","party","2000s"]
+  },
+  "14": {
+    "index": "014",
+    "title": "Rip & Tear",
+    "artist": "Mick Gordon",
+    "cover": "014.png",
+    "tags": ["metal","industrial-metal","soundtrack","video-game","heavy","instrumental","doom"]
+  },
+  "15": {
+    "index": "015",
+    "title": "Leck Mich Im Arsch K231",
+    "artist": "Wolfgang Amadeus Mozart",
+    "cover": "015.png",
+    "tags": ["classical","mozart","choral","classical-period","humorous","vocal"]
+  },
+  "16": {
+    "index": "016",
+    "title": "When A Fire Starts To Burn",
+    "artist": "Disclosure",
+    "cover": "016.png",
+    "tags": ["house","deep-house","electronic","uk-garage","dance","club"]
+  },
+  "17": {
+    "index": "017",
+    "title": "Bassline Junkie",
+    "artist": "Dizzee Rascal",
+    "cover": "017.png",
+    "tags": ["grime","hip-hop","uk","electronic","bass","party"]
+  },
+  "18": {
+    "index": "018",
+    "title": "Non Je Ne Regrette Rien",
+    "artist": "Édith Piaf",
+    "cover": "018.png",
+    "tags": ["chanson","french","classic","vocal","emotional","1940s"]
+  },
+  "19": {
+    "index": "019",
+    "title": "Rhapsody In Blue",
+    "artist": "George Gershwin",
+    "cover": "019.png",
+    "tags": ["classical","orchestral","jazz","symphonic","american","piano","20th-century"]
+  },
+  "20": {
+    "index": "020",
+    "title": "Danzón No. 2",
+    "artist": "Arturo Márquez",
+    "cover": "020.png",
+    "tags": ["classical","orchestral","mexican","danzon","latin","concert"]
+  },
+  "21": {
+    "index": "021",
+    "title": "My Baby Just Cares For Me",
+    "artist": "Nina Simone",
+    "cover": "021.png",
+    "tags": ["jazz","vocal-jazz","blues","soul","classic","piano"]
+  },
+  "22": {
+    "index": "022",
+    "title": "Amari Szi Amari",
+    "artist": "Efkan Şeşen",
+    "cover": "022.png",
+    "tags": ["world","turkish","folk","traditional","acoustic"]
+  },
+  "23": {
+    "index": "023",
+    "title": "Tshanka Tshanka",
+    "artist": "Tram des Balkans",
+    "cover": "023.png",
+    "tags": ["balkan","folk","world","dance","acoustic","vocal"]
+  },
+  "24": {
+    "index": "024",
+    "title": "Africa",
+    "artist": "Bill Laurance Michael League",
+    "cover": "024.png",
+    "tags": ["jazz","fusion","instrumental","contemporary-jazz","world","piano"]
+  },
+  "25": {
+    "index": "025",
+    "title": "Lunático",
+    "artist": "Gotan Project",
+    "cover": "025.png",
+    "tags": ["tango","electronic","neotango","argentinian","downtempo","world"]
+  },
+  "26": {
+    "index": "026",
+    "title": "J'aime Mon Pays",
+    "artist": "Sexy Sushi",
+    "cover": "026.png",
+    "tags": ["electropunk","electronic","french","industrial","experimental","dance"]
+  },
+  "27": {
+    "index": "027",
+    "title": "Kick Ce Soit",
+    "artist": "Jacques",
+    "cover": "027.png",
+    "tags": ["electronic","experimental","house","minimal","french"]
+  },
+  "28": {
+    "index": "028",
+    "title": "Sodade",
+    "artist": "Cesária Evora",
+    "cover": "028.png",
+    "tags": ["cape-verdean","morna","world","folk","acoustic","melancholic"]
+  },
+  "29": {
+    "index": "029",
+    "title": "La Symphonie Des éclairs",
+    "artist": "Zaho de Sagazan",
+    "cover": "029.png",
+    "tags": ["french","electropop","chanson","indie","dramatic","synth-pop"]
+  },
+  "30": {
+    "index": "030",
+    "title": "Chalouper",
+    "artist": "Gaël Faye",
+    "cover": "030.png",
+    "tags": ["hip-hop","spoken-word","world","french","african","poetic"]
+  },
+  "31": {
+    "index": "031",
+    "title": "La Tendresse",
+    "artist": "Margaux Joubert",
+    "cover": "031.png",
+    "tags": ["chanson","french","acoustic","ballad","gentle","vocal"]
+  },
+  "32": {
+    "index": "032",
+    "title": "Beethoven In Havana",
+    "artist": "Joachim Horsley",
+    "cover": "032.png",
+    "tags": ["classical-crossover","latin","cuban","piano","instrumental","jazz","world"]
+  },
+  "33": {
+    "index": "033",
+    "title": "Marea Negra",
+    "artist": "Bachar Mar-Khalifé",
+    "cover": "033.png",
+    "tags": ["world","middle-eastern","jazz","experimental","piano","vocal","lebanese"]
+  },
+  "34": {
+    "index": "034",
+    "title": "Purcell Music For A While",
+    "artist": "Henry Purcell Dawn Upshaw",
+    "cover": "034.png",
+    "tags": ["classical","baroque","english","aria","soprano","early-music","vocal"]
+  },
+  "35": {
+    "index": "035",
+    "title": "Come On Come On",
+    "artist": "Elephanz",
+    "cover": "035.png",
+    "tags": ["indie-pop","pop-rock","french","electronic","alternative"]
+  },
+  "36": {
+    "index": "036",
+    "title": "PEAU NEUVE",
+    "artist": "NACH",
+    "cover": "036.png",
+    "tags": ["french","pop","chanson","indie","emotional","female-vocal"]
+  },
+  "37": {
+    "index": "037",
+    "title": "Wicked Streets",
+    "artist": "J Bernardt",
+    "cover": "037.png",
+    "tags": ["indie","electronic","alternative","soul","downtempo","belgian"]
+  },
+  "38": {
+    "index": "038",
+    "title": "What A Wonderful World",
+    "artist": "Nick Cave Shane MacGowan",
+    "cover": "038.png",
+    "tags": ["ballad","folk","cover","duet","emotional","acoustic"]
+  },
+  "39": {
+    "index": "039",
+    "title": "Balade Brésilienne",
+    "artist": "Gaël Faye Flavia Coelho",
+    "cover": "039.png",
+    "tags": ["brazilian","world","french","latin","acoustic","duet"]
+  },
+  "40": {
+    "index": "040",
+    "title": "Subzero",
+    "artist": "Ben Klock",
+    "cover": "040.png",
+    "tags": ["techno","minimal","electronic","club","berlin","instrumental"]
+  },
+  "41": {
+    "index": "041",
+    "title": "Don't Stop Me Now",
+    "artist": "Queen",
+    "cover": "041.png",
+    "tags": ["rock","classic-rock","70s","anthem","energetic","british","piano"]
+  },
+  "42": {
+    "index": "042",
+    "title": "Lone Digger",
+    "artist": "Caravan Palace",
+    "cover": "042.png",
+    "tags": ["electro-swing","swing","electronic","dance","jazz","french"]
+  },
+  "43": {
+    "index": "043",
+    "title": "Rasputin",
+    "artist": "Majestic Boney M",
+    "cover": "043.png",
+    "tags": ["disco","dance","remix","party","electronic","pop"]
+  },
+  "44": {
+    "index": "044",
+    "title": "Topdown",
+    "artist": "Channel Tres",
+    "cover": "044.png",
+    "tags": ["house","hip-hop","electronic","groove","west-coast","dance"]
+  },
+  "45": {
+    "index": "045",
+    "title": "Kiss Me In The Morning",
+    "artist": "The Eddy Jorja Smith",
+    "cover": "045.png",
+    "tags": ["jazz","neo-soul","soundtrack","vocal","smooth","contemporary"]
+  },
+  "46": {
+    "index": "046",
+    "title": "Wondercash",
+    "artist": "Casseurs Flowters",
+    "cover": "046.png",
+    "tags": ["hip-hop","rap","french","comedy","urban"]
+  },
+  "47": {
+    "index": "047",
+    "title": "I Wanna Be Like You",
+    "artist": "Robbie Williams Olly Murs",
+    "cover": "047.png",
+    "tags": ["jazz","swing","disney","cover","duet","big-band"]
+  },
+  "48": {
+    "index": "048",
+    "title": "Ttabla Musique De Fëte Vol 2",
+    "artist": "TAXI KEBAB",
+    "cover": "048.png",
+    "tags": ["electronic","middle-eastern","world","dance","experimental","percussion"]
+  },
+  "49": {
+    "index": "049",
+    "title": "Caravan",
+    "artist": "Rémi Panossian",
+    "cover": "049.png",
+    "tags": ["jazz","piano","trio","instrumental","modern-jazz"]
+  },
+  "50": {
+    "index": "050",
+    "title": "Walkman",
+    "artist": "SebastiAn",
+    "cover": "050.png",
+    "tags": ["electro","electronic","french-touch","distorted","dance","experimental"]
+  },
+  "51": {
+    "index": "051",
+    "title": "Holm",
+    "artist": "Emel",
+    "cover": "051.png",
+    "tags": ["world","electronic","arabic","art-pop","tunisia","female-vocal"]
+  },
+  "52": {
+    "index": "052",
+    "title": "Maloya Ton Tisane",
+    "artist": "Michou",
+    "cover": "052.png",
+    "tags": ["maloya","reunion","world","folk","percussion","traditional"]
+  },
+  "53": {
+    "index": "053",
+    "title": "Pankobabaunka",
+    "artist": "ORANGE",
+    "cover": "053.png",
+    "tags": ["rock","alternative","experimental","instrumental","energetic"]
+  },
+  "54": {
+    "index": "054",
+    "title": "Bulgarian Chicks",
+    "artist": "Balkan Beat Box",
+    "cover": "054.png",
+    "tags": ["balkan","electronic","world","dance","brass","party"]
+  },
+  "55": {
+    "index": "055",
+    "title": "Tanca",
+    "artist": "Iosonouncane",
+    "cover": "055.png",
+    "tags": ["experimental","art-pop","electronic","italian","progressive"]
+  },
+  "56": {
+    "index": "056",
+    "title": "Crocodile",
+    "artist": "Colas",
+    "cover": "056.png",
+    "tags": ["indie","rock","french","alternative","garage-rock"]
+  },
+  "57": {
+    "index": "057",
+    "title": "Swipe Right",
+    "artist": "Hippocampe Fou",
+    "cover": "057.png",
+    "tags": ["hip-hop","rap","french","humorous","spoken-word"]
+  },
+  "58": {
+    "index": "058",
+    "title": "I'm Outta Love",
+    "artist": "Anastacia",
+    "cover": "058.png",
+    "tags": ["pop","dance-pop","2000s","female-vocal","radio-hit"]
+  },
+  "59": {
+    "index": "059",
+    "title": "VIEWS",
+    "artist": "Noga Erez ROUSSO",
+    "cover": "059.png",
+    "tags": ["alternative","electronic","acoustic","live","indie","experimental"]
+  },
+  "60": {
+    "index": "060",
+    "title": "Désarmée",
+    "artist": "Laura Cahen",
+    "cover": "060.png",
+    "tags": ["french","chanson","indie-folk","acoustic","female-vocal","melancholic"]
+  },
+    "61": {
+    "index": "061",
+    "title": "Je Veux Tes Yeux",
+    "artist": "Angèle",
+    "cover": "061.png",
+    "tags": ["pop","electropop","french","belgian","dance-pop","female-vocal"]
+  },
+  "62": {
+    "index": "062",
+    "title": "Dancing In The Ring",
+    "artist": "Xavier Polycarpe",
+    "cover": "062.png",
+    "tags": ["indie-pop","pop-rock","folk","uplifting","acoustic","french"]
+  },
+  "63": {
+    "index": "063",
+    "title": "I Know",
+    "artist": "Irma",
+    "cover": "063.png",
+    "tags": ["soul","folk","acoustic","pop","cameroonian","female-vocal"]
+  },
+  "64": {
+    "index": "064",
+    "title": "Disco Yes",
+    "artist": "Tom Misch Poppy Ajudha",
+    "cover": "064.png",
+    "tags": ["funk","disco","neo-soul","jazz","groove","british"]
+  },
+  "65": {
+    "index": "065",
+    "title": "Bonne Nuit",
+    "artist": "Fabulous Trobadors",
+    "cover": "065.png",
+    "tags": ["occitan","folk","world","choral","traditional","french"]
+  },
+  "66": {
+    "index": "066",
+    "title": "Manic",
+    "artist": "Wage War",
+    "cover": "066.png",
+    "tags": ["metalcore","metal","hardcore","heavy","aggressive","modern-metal"]
+  },
+  "67": {
+    "index": "067",
+    "title": "Basique",
+    "artist": "Orelsan",
+    "cover": "067.png",
+    "tags": ["rap","hip-hop","french","urban","modern","spoken-word"]
+  },
+  "68": {
+    "index": "068",
+    "title": "Petit Pays",
+    "artist": "Cesária Evora",
+    "cover": "068.png",
+    "tags": ["morna","cape-verdean","world","folk","acoustic","melancholic"]
+  },
+  "69": {
+    "index": "069",
+    "title": "L'amour à La Plage",
+    "artist": "Suarez Alice on the Roof",
+    "cover": "069.png",
+    "tags": ["pop","french","summer","duet","indie-pop","feel-good"]
+  },
+  "70": {
+    "index": "070",
+    "title": "Porte Du Soleil",
+    "artist": "Tim Dup Gaël Faye",
+    "cover": "070.png",
+    "tags": ["chanson","french","indie","duet","poetic","acoustic"]
+  },
+  "71": {
+    "index": "071",
+    "title": "Ya Laure Hobouki",
+    "artist": "Rosemary Standley Dom La Nena Birds on a Wire",
+    "cover": "071.png",
+    "tags": ["world","folk","middle-eastern","acoustic","duet","traditional"]
+  },
+  "72": {
+    "index": "072",
+    "title": "The Owl Moans Low",
+    "artist": "Lonely Drifter Karen",
+    "cover": "072.png",
+    "tags": ["indie-folk","chamber-pop","alternative","dreamy","female-vocal"]
+  },
+  "73": {
+    "index": "073",
+    "title": "L'Autre Dimension",
+    "artist": "oOgo La Fine Equipe",
+    "cover": "073.png",
+    "tags": ["electronic","hip-hop","beat","instrumental","downtempo","french"]
+  },
+  "74": {
+    "index": "074",
+    "title": "Asturias",
+    "artist": "Youn Sun Nah",
+    "cover": "074.png",
+    "tags": ["jazz","classical-crossover","spanish","guitar","vocal","korean"]
+  },
+  "75": {
+    "index": "075",
+    "title": "Triohatala",
+    "artist": "Stimmhorn",
+    "cover": "075.png",
+    "tags": ["alpine","folk","swiss","experimental","vocal","traditional"]
+  },
+  "76": {
+    "index": "076",
+    "title": "EMet",
+    "artist": "Anakronic Electro Orkestra",
+    "cover": "076.png",
+    "tags": ["balkan","electronic","world","dance","gypsy","fusion"]
+  },
+  "77": {
+    "index": "077",
+    "title": "Pet Sound",
+    "artist": "Puppetmastaz",
+    "cover": "077.png",
+    "tags": ["hip-hop","alternative","electronic","experimental","comedy","rap"]
+  },
+  "78": {
+    "index": "078",
+    "title": "SATAN 3",
+    "artist": "Vald",
+    "cover": "078.png",
+    "tags": ["rap","hip-hop","trap","french","urban","dark"]
+  },
+  "79": {
+    "index": "079",
+    "title": "The House Of The Rising Sun",
+    "artist": "Minoru Muraoka",
+    "cover": "079.png",
+    "tags": ["folk","japanese","shakuhachi","instrumental","traditional","cover"]
+  },
+  "80": {
+    "index": "080",
+    "title": "Soy Yo",
+    "artist": "Bomba Estéreo",
+    "cover": "080.png",
+    "tags": ["latin","electronic","cumbia","colombian","dance","world"]
+  },
+  "81": {
+    "index": "081",
+    "title": "Nias In Paris",
+    "artist": "JAŸ-Z Kanye West",
+    "cover": "081.png",
+    "tags": ["rap","hip-hop","trap","american","club","urban"]
+  },
+  "82": {
+    "index": "082",
+    "title": "Fais-moi Mal Johnny",
+    "artist": "Boris Vian Magali Noël",
+    "cover": "082.png",
+    "tags": ["chanson","french","cabaret","humorous","theatrical","classic"]
+  },
+  "83": {
+    "index": "083",
+    "title": "Quartz",
+    "artist": "French 79",
+    "cover": "083.png",
+    "tags": ["electronic","synthwave","instrumental","french","dreamy","electro"]
+  },
+  "84": {
+    "index": "084",
+    "title": "Winterreise D911 No7 Auf Dem Flusse",
+    "artist": "Franz Schubert Dietrich Fischer-Dieskau Gerald Moore",
+    "cover": "084.png",
+    "tags": ["classical","romantic","lied","baritone","piano","schubert","art-song"]
+  },
+  "85": {
+    "index": "085",
+    "title": "Da Funk",
+    "artist": "Daft Punk",
+    "cover": "085.png",
+    "tags": ["house","french-touch","electronic","dance","classic","instrumental"]
+  },
+  "86": {
+    "index": "086",
+    "title": "Overture/And All That Jazz",
+    "artist": "Catherine Zeta-Jones Renée Zellweger Taye Diggs",
+    "cover": "086.png",
+    "tags": ["musical","broadway","jazz","soundtrack","showtunes","cabaret"]
+  },
+  "87": {
+    "index": "087",
+    "title": "Introduction Et Variations Sur La Belle Meunière",
+    "artist": "Franz Schubert Emmanuel Pahud Eric Le Sage",
+    "cover": "087.png",
+    "tags": ["classical","romantic","flute","piano","chamber-music","instrumental"]
+  },
+  "88": {
+    "index": "088",
+    "title": "Nature Boy",
+    "artist": "Nat King Cole",
+    "cover": "088.png",
+    "tags": ["jazz","vocal-jazz","ballad","classic","american","crooner"]
+  },
+  "89": {
+    "index": "089",
+    "title": "Petite Fleur",
+    "artist": "Sidney Bechet",
+    "cover": "089.png",
+    "tags": ["jazz","traditional-jazz","clarinet","soprano-sax","swing","classic"]
+  },
+  "90": {
+    "index": "090",
+    "title": "Symphony No2 In C Minor Resurrection",
+    "artist": "Gustav Mahler",
+    "cover": "090.png",
+    "tags": ["classical","romantic","symphony","orchestral","mahler","epic","instrumental"]
+  },
+    "91": {
+    "index": "091",
+    "title": "Symphonie N°9 En Mi Mineur Op. 95 'Du Nouveau Monde' – Allegro Con Fuoco",
+    "artist": "Antonín Dvořák Slovak Philharmonic Kurt Redel",
+    "cover": "091.png",
+    "tags": ["classical","romantic","symphony","orchestral","dvorak","czech","instrumental"]
+  },
+  "92": {
+    "index": "092",
+    "title": "La Moldau",
+    "artist": "Bedřich Smetana Slovak Philharmonic Kurt Redel",
+    "cover": "092.png",
+    "tags": ["classical","romantic","symphonic-poem","orchestral","czech","nature","instrumental"]
+  },
+  "93": {
+    "index": "093",
+    "title": "Shinogi",
+    "artist": "Skream Kodo",
+    "cover": "093.png",
+    "tags": ["dubstep","electronic","taiko","japanese","bass","fusion","instrumental"]
+  },
+  "94": {
+    "index": "094",
+    "title": "AKH Odessa",
+    "artist": "Parov Stelar Russian Gentlemen Club",
+    "cover": "094.png",
+    "tags": ["electro-swing","electronic","jazz","swing","dance","balkan","fusion"]
+  },
+  "95": {
+    "index": "095",
+    "title": "Je Possède Des Thunes",
+    "artist": "David Castello-Lopes",
+    "cover": "095.png",
+    "tags": ["comedy","chanson","french","satire","humorous","pop"]
+  },
+  "96": {
+    "index": "096",
+    "title": "I've No More Fucks To Give",
+    "artist": "Thomas Benjamin Wild Esq Damian Clark",
+    "cover": "096.png",
+    "tags": ["comedy","cabaret","ukulele","humorous","viral","explicit"]
+  },
+  "97": {
+    "index": "097",
+    "title": "C'est Normal",
+    "artist": "Brigitte Fontaine Areski Belkacem",
+    "cover": "097.png",
+    "tags": ["experimental","chanson","french","art-pop","spoken-word","avant-garde"]
+  },
+  "98": {
+    "index": "098",
+    "title": "Jeanmarc",
+    "artist": "Maggy Bolle",
+    "cover": "098.png",
+    "tags": ["comedy","chanson","french","folk","humorous","acoustic"]
+  },
+  "99": {
+    "index": "099",
+    "title": "Procrastination",
+    "artist": "Juliette",
+    "cover": "099.png",
+    "tags": ["chanson","french","cabaret","humorous","piano","storytelling"]
+  },
+  "100": {
+    "index": "100",
+    "title": "La Plus Belle C'est Ma Mère",
+    "artist": "Agnès Bihl",
+    "cover": "100.png",
+    "tags": ["chanson","french","acoustic","female-vocal","storytelling","poetic"]
+  },
+  "101": {
+    "index": "101",
+    "title": "Mazunte",
+    "artist": "Zoufris Maracas",
+    "cover": "101.png",
+    "tags": ["world","chanson","latin","reggae","french","acoustic"]
+  },
+  "102": {
+    "index": "102",
+    "title": "INSORTABLXS",
+    "artist": "Le Talu",
+    "cover": "102.png",
+    "tags": ["rap","hip-hop","french","alternative","experimental"]
+  },
+  "103": {
+    "index": "103",
+    "title": "Out Here",
+    "artist": "Thornato",
+    "cover": "103.png",
+    "tags": ["world","electronic","afrobeat","dance","percussion","instrumental"]
+  },
+  "104": {
+    "index": "104",
+    "title": "Watch Me Dance",
+    "artist": "The Architect",
+    "cover": "104.png",
+    "tags": ["hip-hop","electronic","funk","soul","dance","sampling"]
+  },
+  "105": {
+    "index": "105",
+    "title": "Violin Concerto In D Minor Op. 47 I Allegro Moderato",
+    "artist": "Jean Sibelius Hilary Hahn Swedish Radio Symphony Orchestra Esa-Pekka Salonen",
+    "cover": "105.png",
+    "tags": ["classical","romantic","violin","concerto","orchestral","finnish","instrumental"]
+  },
+  "106": {
+    "index": "106",
+    "title": "Into The Unknown",
+    "artist": "Over the Garden Wall The Blasting Company Jack Jones",
+    "cover": "106.png",
+    "tags": ["soundtrack","folk","cartoon","story","acoustic","americana","whimsical"]
+  },
+  "107": {
+    "index": "107",
+    "title": "12 Danzas Españolas Op. 37 No. 5 Andaluza",
+    "artist": "Enrique Granados Alicia de Larrocha",
+    "cover": "107.png",
+    "tags": ["classical","romantic","piano","spanish","instrumental","solo"]
+  },
+  "108": {
+    "index": "108",
+    "title": "Twin Shadow",
+    "artist": "Canine",
+    "cover": "108.png",
+    "tags": ["indie-rock","alternative","electronic","french","atmospheric"]
+  },
+  "109": {
+    "index": "109",
+    "title": "El Cuarto De Tula",
+    "artist": "Buena Vista Social Club",
+    "cover": "109.png",
+    "tags": ["son-cubano","cuban","latin","world","traditional","dance","acoustic"]
+  },
+  "110": {
+    "index": "110",
+    "title": "Another Brick In The Wall Pt. 2",
+    "artist": "Pink Floyd",
+    "cover": "110.png",
+    "tags": ["rock","progressive-rock","classic-rock","70s","british","anthem"]
+  },
+  "111": {
+    "index": "111",
+    "title": "6 Moments Musicaux D780 No.3 Allegro Moderato",
+    "artist": "Franz Schubert Alfred Brendel",
+    "cover": "111.png",
+    "tags": ["classical","romantic","piano","solo","schubert","instrumental"]
+  },
+  "112": {
+    "index": "112",
+    "title": "Grieg Suite No.1 From Peer Gynt Op.46 III Anitra's Dance",
+    "artist": "Edvard Grieg Sakari Oramo City Of Birmingham Symphony Orchestra",
+    "cover": "112.png",
+    "tags": ["classical","romantic","orchestral","peer-gynt","norwegian","dance","instrumental"]
+  },
+  "113": {
+    "index": "113",
+    "title": "Mademoiselle Scarabée",
+    "artist": "Pierre Gripari",
+    "cover": "113.png",
+    "tags": ["story","children","spoken-word","audiobook","french","fairy-tale"]
+  },
+  "114": {
+    "index": "114",
+    "title": "Le Livre",
+    "artist": "Pierre Gripari",
+    "cover": "114.png",
+    "tags": ["story","children","spoken-word","audiobook","french","fairy-tale"]
+  },
+  "115": {
+    "index": "115",
+    "title": "L'enfant d'Éléphant",
+    "artist": "Michaël Lonsdale",
+    "cover": "115.png",
+    "tags": ["story","children","spoken-word","audiobook","kipling","french"]
+  },
+  "116": {
+    "index": "116",
+    "title": "Le Commencement Des Tatous",
+    "artist": "Michaël Lonsdale",
+    "cover": "116.png",
+    "tags": ["story","children","spoken-word","audiobook","kipling","french"]
+  },
+  "117": {
+    "index": "117",
+    "title": "Trouble Of The World",
+    "artist": "Mahom",
+    "cover": "117.png",
+    "tags": ["dub","reggae","electronic","bass","world","instrumental"]
+  },
+  "118": {
+    "index": "118",
+    "title": "Prison Dore",
+    "artist": "Zoufris Maracas",
+    "cover": "118.png",
+    "tags": ["world","chanson","reggae","folk","french","acoustic"]
+  },
+  "119": {
+    "index": "119",
+    "title": "Introduction Theme And Variations In E Minor On 'Trockne Blumen'",
+    "artist": "Franz",
+    "cover": "119.png",
+    "tags": ["classical","romantic","flute","piano","chamber-music","instrumental","schubert"]
+  },
+  "120": {
+    "index": "120",
+    "title": "Everybody Needs Somebody To Love",
+    "artist": "The Blues Brothers",
+    "cover": "120.png",
+    "tags": ["blues","soul","rhythm-and-blues","rock","movie","party","classic"]
+  }
+}

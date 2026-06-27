@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kaibox</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Kaibox</h1>
+  <div class="search-wrap">
+    <label for="search" class="visually-hidden">Search</label>
+    <input id="search" type="search" placeholder="Search by title, artist, index, or tag" aria-label="Search" />
+  </div>
+  <div id="list"></div>
+  <div id="modal" class="modal" aria-hidden="true" role="dialog">
+    <button id="modal-close" class="modal-close" aria-label="Close">×</button>
+    <img id="modal-img" class="modal-img" src="" alt="" />
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
